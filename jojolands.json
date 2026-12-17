@@ -1,0 +1,141 @@
+{
+  "title": "The JoJoLands (AI-Colored)",
+  "description": "JoJo's Bizarre Adventure Part 9, AI-colored edition. Chapters 33-43.",
+  "artist": "Hirohiko Araki",
+  "author": "Hirohiko Araki",
+  "cover": "PASTE_COVER_IMAGE_LINK_HERE",
+  "chapters": {
+    "33": {
+      "title": "Chapter 33",
+      "volume": "",
+      "last_updated": "1797549060",
+      "groups": {
+        "AI-Colored": [
+          "PASTE_CH33_PAGE_01_LINK",
+          "PASTE_CH33_PAGE_02_LINK",
+          "PASTE_CH33_PAGE_03_LINK"
+        ]
+      }
+    },
+    "34": {
+      "title": "Chapter 34",
+      "volume": "",
+      "last_updated": "1797549060",
+      "groups": {
+        "AI-Colored": [
+          "PASTE_CH34_PAGE_01_LINK",
+          "PASTE_CH34_PAGE_02_LINK",
+          "PASTE_CH34_PAGE_03_LINK"
+        ]
+      }
+    },
+    "35": {
+      "title": "Chapter 35",
+      "volume": "",
+      "last_updated": "1797549060",
+      "groups": {
+        "AI-Colored": [
+          "PASTE_CH35_PAGE_01_LINK",
+          "PASTE_CH35_PAGE_02_LINK",
+          "PASTE_CH35_PAGE_03_LINK"
+        ]
+      }
+    },
+    "36": {
+      "title": "Chapter 36",
+      "volume": "",
+      "last_updated": "1797549060",
+      "groups": {
+        "AI-Colored": [
+          "PASTE_CH36_PAGE_01_LINK",
+          "PASTE_CH36_PAGE_02_LINK",
+          "PASTE_CH36_PAGE_03_LINK"
+        ]
+      }
+    },
+    "37": {
+      "title": "Chapter 37",
+      "volume": "",
+      "last_updated": "1797549060",
+      "groups": {
+        "AI-Colored": [
+          "PASTE_CH37_PAGE_01_LINK",
+          "PASTE_CH37_PAGE_02_LINK",
+          "PASTE_CH37_PAGE_03_LINK"
+        ]
+      }
+    },
+    "38": {
+      "title": "Chapter 38",
+      "volume": "",
+      "last_updated": "1797549060",
+      "groups": {
+        "AI-Colored": [
+          "PASTE_CH38_PAGE_01_LINK",
+          "PASTE_CH38_PAGE_02_LINK",
+          "PASTE_CH38_PAGE_03_LINK"
+        ]
+      }
+    },
+    "39": {
+      "title": "Chapter 39",
+      "volume": "",
+      "last_updated": "1797549060",
+      "groups": {
+        "AI-Colored": [
+          "PASTE_CH39_PAGE_01_LINK",
+          "PASTE_CH39_PAGE_02_LINK",
+          "PASTE_CH39_PAGE_03_LINK"
+        ]
+      }
+    },
+    "40": {
+      "title": "Chapter 40",
+      "volume": "",
+      "last_updated": "1797549060",
+      "groups": {
+        "AI-Colored": [
+          "PASTE_CH40_PAGE_01_LINK",
+          "PASTE_CH40_PAGE_02_LINK",
+          "PASTE_CH40_PAGE_03_LINK"
+        ]
+      }
+    },
+    "41": {
+      "title": "Chapter 41",
+      "volume": "",
+      "last_updated": "1797549060",
+      "groups": {
+        "AI-Colored": [
+          "PASTE_CH41_PAGE_01_LINK",
+          "PASTE_CH41_PAGE_02_LINK",
+          "PASTE_CH41_PAGE_03_LINK"
+        ]
+      }
+    },
+    "42": {
+      "title": "Chapter 42",
+      "volume": "",
+      "last_updated": "1797549060",
+      "groups": {
+        "AI-Colored": [
+          "PASTE_CH42_PAGE_01_LINK",
+          "PASTE_CH42_PAGE_02_LINK",
+          "PASTE_CH42_PAGE_03_LINK"
+        ]
+      }
+    },
+    "43": {
+      "title": "Chapter 43",
+      "volume": "",
+      "last_updated": "1797549060",
+      "groups": {
+        "AI-Colored": [
+          "PASTE_CH43_PAGE_01_LINK",
+          "PASTE_CH43_PAGE_02_LINK",
+          "PASTE_CH43_PAGE_03_LINK"
+        ]
+      }
+    }
+  }
+}
